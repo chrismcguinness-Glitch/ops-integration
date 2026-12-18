@@ -2,7 +2,7 @@
    - index.html: network first (always the latest version online), cached copy offline
    - icons, manifest and the Supabase library: served from cache, refreshed in the background
    - Supabase data, sign-in and email calls are never cached */
-const CACHE = "foodhub-kpi-v6.0c";
+const CACHE = "foodhub-kpi-v6.0e";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png"];
 const CDN = ["cdn.jsdelivr.net"];
 
