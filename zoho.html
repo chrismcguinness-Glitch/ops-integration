@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connecting Zoho Mail</title>
+<style>body{font-family:system-ui,sans-serif;background:#f6f6f6;color:#161616;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}p{font-size:16px}</style></head>
+<body><p>Connecting your Zoho Mail… you will be back on the dashboard in a moment.</p>
+<script>
+/* Zoho sends people back here after "Accept". This page only passes the result on to the dashboard. */
+(function(){var q=new URLSearchParams(location.search),o=new URLSearchParams();
+o.set("zs",q.get("state")||"");if(q.get("code"))o.set("zc",q.get("code"));if(q.get("accounts-server"))o.set("za",q.get("accounts-server"));if(q.get("error"))o.set("ze",q.get("error"));
+location.replace("./?"+o.toString());})();
+</script></body></html>
